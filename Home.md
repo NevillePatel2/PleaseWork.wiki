@@ -1,1 +1,1 @@
-Welcome to the PleaseWork wiki!
+Welcome to the WikiExample wiki!
